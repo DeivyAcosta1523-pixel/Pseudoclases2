@@ -1,0 +1,71 @@
+
+body {
+  font-family: 'Verdana', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  line-height: 1.6;
+}
+
+
+header, footer {
+  background-color: #222;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem;
+}
+
+
+nav ul li a:hover {
+  background-color: #444;
+  border-radius: 5px;
+}
+
+nav ul li a:focus {
+  outline: 2px solid gold;
+}
+
+nav ul li a:active {
+  background-color: #000;
+}
+
+
+ul li:first-child {
+  font-weight: bold;
+  color: darkred;
+}
+
+ul li:nth-child(2) {
+  color: darkblue;
+}
+
+
+h2::before {
+  content: "✨ ";
+}
+
+p::first-letter {
+  font-size: 1.5rem;
+  color: darkgreen;
+}
+
+footer p::after {
+  content: " | ¡Magia sin límites!";
+  color: lightgray;
+}
+
+
+ul li {
+  transition: transform 0.3s ease;
+}
+
+ul li:hover {
+  transform: scale(1.1);
+}
